@@ -1,0 +1,3 @@
+Stray Cat Helper allows you to better interact with stray cats or new home cats. Scientific research shows that the first-time cats have different food intakes according to their gender, age and weather. If you can meet the basic food needs of cats, you can make cats closer to you, and regular feeding can also make cats have Good eating habits can also save food.
+
+This application was developed independently by Kathleen C Kemp
